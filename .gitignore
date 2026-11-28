@@ -1,0 +1,11 @@
+# Obsidian workspace state (if the example vault is opened in Obsidian)
+.obsidian/
+.trash/
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+# Editor and OS files
+*.swp
+*~
+.DS_Store
